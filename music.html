@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music — Alan Jackson</title>
+  <link rel="stylesheet" href="css/alanj.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Alan Jackson</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="music.html">Music</a>
+      <a href="videos.html">Videos</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Music</h1>
+
+    <div class="track">
+      <img src="images/btwd.jpg" alt="Song 1 cover" class="cover"/>
+      <div class="track-info">
+        <h3>🔥 Between_the_Devil_and_Me</h3>
+        <div class="equalizer"></div>
+        <audio controls onplay="showEqualizer(this)" onpause="hideEqualizer(this)">
+          <source src="Alan_Jackson_-_Between_the_Devil_and_Me_CeeNaija.com_.mp3" type="audio/mpeg"/>
+        </audio>
+        <div class="track-actions">
+          <a class="btn sm" href="https://audiomack.com/officialalanjackson/song/between-the-devil-and-me?share-user-id=21404198" download>Download</a>
+          <a class="btn sm outline" target="_blank" href="https://audiomack.com">Audiomack</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="track">
+      <img src="images/blessed.jpg" alt="Song 2 cover" class="cover"/>
+      <div class="track-info">
+        <h3>🎶 Blessed Assurance</h3>
+        <div class="equalizer"></div>
+        <audio controls onplay="showEqualizer(this)" onpause="hideEqualizer(this)">
+          <source src="Alan_Jackson_-_Blessed_Assurance_CeeNaija.com_.mp3" type="audio/mpeg"/>
+        </audio>
+        <div class="track-actions">
+          <a class="btn sm" href="https://audiomack.com/officialalanjackson/song/blessed-assurance?share-user-id=21404198" download>Download</a>
+          <a class="btn sm outline" target="_blank" href="https://audiomack.com">Audiomack</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="track">
+      <img src="images/where.jpg" alt="Song 3 cover" class="cover"/>
+      <div class="track-info">
+        <h3>🎧 Where_Have_You_Gone</h3>
+        <div class="equalizer"></div>
+        <audio controls onplay="showEqualizer(this)" onpause="hideEqualizer(this)">
+          <source src="Alan_Jackson_-_Where_Have_You_Gone_CeeNaija.com_.mp3" type="audio/mpeg"/>
+        </audio>
+        <div class="track-actions">
+          <a class="btn sm" href="https://audiomack.com/officialalanjackson/album/where-have-you-gone-0150624?share-user-id=21404198" download>Download</a>
+          <a class="btn sm outline" target="_blank" href="https://Audiomack.com">Audiomack</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Alan Jackson. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
